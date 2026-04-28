@@ -1,0 +1,285 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:#fff;
+}
+
+/* HERO */
+.banner{
+    height:100vh;
+    background:url("Rectangle\ 1.jpg") no-repeat center/cover;
+    position:relative;
+}
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:30px 90px;
+}
+
+.brand{
+    font-family:'Playfair Display',serif;
+    font-size:32px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.brand:hover{
+    color:#e8a55a;
+}
+
+.menu{
+    list-style:none;
+    display:flex;
+    gap:40px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#fff;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    color:#e8a55a;
+}
+
+.banner-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+.tagline{
+    letter-spacing:5px;
+    font-size:12px;
+    color:#e8a55a;
+}
+
+.banner-text h1{
+    font-size:62px;
+    line-height:1.2;
+}
+
+/* DESTINATION */
+.destination-wrapper{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.destination{
+    display:flex;
+    gap:120px;
+    align-items:center;
+}
+
+.destination-img img{
+    width:520px;
+    border-radius:6px;
+}
+
+.location{
+    color:#e8a55a;
+    letter-spacing:4px;
+    font-size:12px;
+}
+
+.destination-info h2{
+    font-size:38px;
+    margin:20px 0;
+}
+
+.description{
+    color:#ccc;
+    line-height:1.8;
+    margin-bottom:25px;
+    max-width:480px;
+}
+
+.btn-link{
+    text-decoration:none;
+    color:#e8a55a;
+    letter-spacing:2px;
+}
+
+/* MOUNTAIN */
+.mountain{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.8)),
+    url("bromo.jpg") center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.mountain-content{
+    max-width:850px;
+}
+
+.mountain-small{
+    color:#e8a55a;
+    letter-spacing:6px;
+    margin-bottom:20px;
+    font-size:13px;
+}
+
+.mountain-content h2{
+    font-size:52px;
+    margin-bottom:25px;
+}
+
+.mountain-content p{
+    color:#ddd;
+    margin-bottom:30px;
+}
+
+/* CARDS */
+.explore-section{
+    display:flex;
+    justify-content:center;
+    gap:60px;
+    padding:120px 0;
+}
+
+.explore-card{
+    position:relative;
+    width:320px;
+    overflow:hidden;
+}
+
+.explore-card img{
+    width:100%;
+    height:450px;
+    object-fit:cover;
+    transition:0.5s;
+}
+
+.explore-card:hover img{
+    transform:scale(1.05);
+}
+
+.center .overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.75);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    opacity:0;
+    transition:0.5s;
+}
+
+.center:hover .overlay{
+    opacity:1;
+}
+
+/* CULTURE */
+.culture-area{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:100px;
+    padding:120px 80px;
+}
+
+.culture-image img{
+    width:450px;
+    border-radius:5px;
+}
+
+/* FOOTER */
+.site-footer{
+    background:#000;
+    padding:100px 0 40px;
+}
+
+.footer-container{
+    width:85%;
+    margin:auto;
+}
+
+.footer-top{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:80px;
+}
+
+.cta{
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+.btn-start{
+    background:#e8a55a;
+    color:#000;
+    padding:12px 30px;
+    border-radius:6px;
+    text-decoration:none;
+}
+
+.footer-middle{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:60px;
+}
+
+.social{
+    display:flex;
+    gap:15px;
+}
+
+.social a{
+    width:40px;
+    height:40px;
+    border:1px solid #333;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    color:#fff;
+    transition:0.3s;
+}
+
+.social a:hover{
+    background:#e8a55a;
+    color:#000;
+}
+
+.footer-links{
+    display:flex;
+    gap:80px;
+}
+
+.link-column h4{
+    margin-bottom:20px;
+    color:#e8a55a;
+}
+
+.link-column ul{
+    list-style:none;
+}
+
+.link-column ul li{
+    margin-bottom:12px;
+    color:#ccc;
+}
+
+.footer-bottom{
+    text-align:right;
+    color:#777;
+}
